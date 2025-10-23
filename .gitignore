@@ -1,0 +1,67 @@
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers système
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dépendances
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+
+# Fichiers de configuration sensibles
+.env
+.env.local
+.env.production
+config.php
+wp-config.php
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.cache
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*.orig
+
+# Dossiers de build/dist
+dist/
+build/
+public/
+
+# Fichiers PHP spécifiques
+*.php~
+error_log
+
+# Fichiers de cache
+cache/
+tmp/
+temp/
+
+# Fichiers uploadés
+uploads/
+media/
+
+# Base de données
+*.sql
+*.sqlite
+*.db
